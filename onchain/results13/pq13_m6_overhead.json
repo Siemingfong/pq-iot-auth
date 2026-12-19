@@ -1,0 +1,321 @@
+{
+  "environment": {
+    "evm": "@ethereumjs/vm 10.1.3",
+    "hardfork": "osaka",
+    "solc": "0.8.28+commit.7893614a.Emscripten.clang"
+  },
+  "rows": [
+    {
+      "scheme": "LMS-H10-W4, n = 32",
+      "design": "DR-0 (root only, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        3268562,
+        3325058,
+        3372316
+      ],
+      "tx_gas_pqanchor6": [
+        3275506,
+        3332002,
+        3379260
+      ],
+      "diff_per_tx": [
+        6944,
+        6944,
+        6944
+      ],
+      "diff_per_device": 694,
+      "per_record_pqanchor5": 3322,
+      "per_record_pqanchor6": 3329,
+      "diff_per_record": 6.94
+    },
+    {
+      "scheme": "LMS-H10-W4, n = 32",
+      "design": "DR-0C (root only, key on-chain)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        3391857,
+        3424908,
+        3373117
+      ],
+      "tx_gas_pqanchor6": [
+        3398801,
+        3431852,
+        3380061
+      ],
+      "diff_per_tx": [
+        6944,
+        6944,
+        6944
+      ],
+      "diff_per_device": 694,
+      "per_record_pqanchor5": 3397,
+      "per_record_pqanchor6": 3404,
+      "diff_per_record": 6.94
+    },
+    {
+      "scheme": "LMS-H10-W4, n = 32",
+      "design": "DR-L (leaves posted, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        4159892,
+        4259273,
+        4282574
+      ],
+      "tx_gas_pqanchor6": [
+        4166836,
+        4266217,
+        4289518
+      ],
+      "diff_per_tx": [
+        6944,
+        6944,
+        6944
+      ],
+      "diff_per_device": 694,
+      "per_record_pqanchor5": 4234,
+      "per_record_pqanchor6": 4241,
+      "diff_per_record": 6.94
+    },
+    {
+      "scheme": "LMS-H10-W4, n = 24",
+      "design": "DR-0 (root only, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        3045301,
+        3040186,
+        3055423
+      ],
+      "tx_gas_pqanchor6": [
+        3052245,
+        3047130,
+        3062367
+      ],
+      "diff_per_tx": [
+        6944,
+        6944,
+        6944
+      ],
+      "diff_per_device": 694,
+      "per_record_pqanchor5": 3047,
+      "per_record_pqanchor6": 3054,
+      "diff_per_record": 6.94
+    },
+    {
+      "scheme": "LMS-H10-W4, n = 24",
+      "design": "DR-0C (root only, key on-chain)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        3105342,
+        3029109,
+        3140745
+      ],
+      "tx_gas_pqanchor6": [
+        3112286,
+        3036053,
+        3147689
+      ],
+      "diff_per_tx": [
+        6944,
+        6944,
+        6944
+      ],
+      "diff_per_device": 694,
+      "per_record_pqanchor5": 3092,
+      "per_record_pqanchor6": 3099,
+      "diff_per_record": 6.94
+    },
+    {
+      "scheme": "LMS-H10-W4, n = 24",
+      "design": "DR-L (leaves posted, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        3896168,
+        3911723,
+        3885740
+      ],
+      "tx_gas_pqanchor6": [
+        3903112,
+        3918667,
+        3892684
+      ],
+      "diff_per_tx": [
+        6944,
+        6944,
+        6944
+      ],
+      "diff_per_device": 694,
+      "per_record_pqanchor5": 3898,
+      "per_record_pqanchor6": 3905,
+      "diff_per_record": 6.94
+    },
+    {
+      "scheme": "HSS (H10-W4)^2, n = 32",
+      "design": "DR-0 (root only, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        6553577,
+        6572327,
+        6534265
+      ],
+      "tx_gas_pqanchor6": [
+        6582071,
+        6600821,
+        6562759
+      ],
+      "diff_per_tx": [
+        28494,
+        28494,
+        28494
+      ],
+      "diff_per_device": 2849,
+      "per_record_pqanchor5": 6553,
+      "per_record_pqanchor6": 6582,
+      "diff_per_record": 28.49
+    },
+    {
+      "scheme": "HSS (H10-W4)^2, n = 32",
+      "design": "DR-0C (root only, key on-chain)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        6572255,
+        6510431,
+        6553371
+      ],
+      "tx_gas_pqanchor6": [
+        6600749,
+        6538925,
+        6581865
+      ],
+      "diff_per_tx": [
+        28494,
+        28494,
+        28494
+      ],
+      "diff_per_device": 2849,
+      "per_record_pqanchor5": 6545,
+      "per_record_pqanchor6": 6574,
+      "diff_per_record": 28.49
+    },
+    {
+      "scheme": "HSS (H10-W4)^2, n = 32",
+      "design": "DR-L (leaves posted, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        7438847,
+        7500845,
+        7433963
+      ],
+      "tx_gas_pqanchor6": [
+        7467341,
+        7529339,
+        7462457
+      ],
+      "diff_per_tx": [
+        28494,
+        28494,
+        28494
+      ],
+      "diff_per_device": 2849,
+      "per_record_pqanchor5": 7458,
+      "per_record_pqanchor6": 7486,
+      "diff_per_record": 28.49
+    },
+    {
+      "scheme": "HSS (H10-W4)^2, n = 24",
+      "design": "DR-0 (root only, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        5643129,
+        5633283,
+        5647857
+      ],
+      "tx_gas_pqanchor6": [
+        5673863,
+        5664017,
+        5678591
+      ],
+      "diff_per_tx": [
+        30734,
+        30734,
+        30734
+      ],
+      "diff_per_device": 3073,
+      "per_record_pqanchor5": 5641,
+      "per_record_pqanchor6": 5672,
+      "diff_per_record": 30.73
+    },
+    {
+      "scheme": "HSS (H10-W4)^2, n = 24",
+      "design": "DR-0C (root only, key on-chain)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        5731029,
+        5648391,
+        5638857
+      ],
+      "tx_gas_pqanchor6": [
+        5761763,
+        5679125,
+        5669591
+      ],
+      "diff_per_tx": [
+        30734,
+        30734,
+        30734
+      ],
+      "diff_per_device": 3073,
+      "per_record_pqanchor5": 5673,
+      "per_record_pqanchor6": 5703,
+      "diff_per_record": 30.73
+    },
+    {
+      "scheme": "HSS (H10-W4)^2, n = 24",
+      "design": "DR-L (leaves posted, key in calldata)",
+      "devices": 10,
+      "k": 100,
+      "batches": 3,
+      "tx_gas_pqanchor5": [
+        6526178,
+        6545726,
+        6540824
+      ],
+      "tx_gas_pqanchor6": [
+        6556912,
+        6576460,
+        6571558
+      ],
+      "diff_per_tx": [
+        30734,
+        30734,
+        30734
+      ],
+      "diff_per_device": 3073,
+      "per_record_pqanchor5": 6538,
+      "per_record_pqanchor6": 6568,
+      "diff_per_record": 30.73
+    }
+  ]
+}

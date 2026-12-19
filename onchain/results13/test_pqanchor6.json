@@ -1,0 +1,296 @@
+{
+  "environment": {
+    "evm": "@ethereumjs/vm 10.1.3",
+    "hardfork": "osaka",
+    "solc": "0.8.28+commit.7893614a.Emscripten.clang"
+  },
+  "passed": 57,
+  "total": 57,
+  "tests": [
+    {
+      "test": "PQAnchor5: honest device registered with RA PQ signature",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5: ECDSA-authorized overwrite of an honest index SUCCEEDS (vulnerability)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5: attacker's root anchored under the honest index is ACCEPTED (vulnerability)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: honest device registered with RA PQ signature",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: seal()",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: ECDSA-authorized overwrite of an honest index is refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: attacker's root anchored under the honest index is rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: ECDSA bootstrap registration before seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: bootstrap cannot overwrite an index in use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: bootstrap only from the RA account",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: no ECDSA registration after seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: PQ registration relayed by any account",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: PQ registration cannot overwrite an index in use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: PQ revocation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: replayed registration authorization rejected after revocation (nonce)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: PQ registration with on-chain key (registerDeviceCodePQ)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6: authorization for op \"register\" not accepted for \"register-code\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n32-H5-W4: root with epoch = leaf index + 1 accepted",
+      "pass": true,
+      "detail": "q=0"
+    },
+    {
+      "test": "PQAnchor5 LMS-n32-H5-W4: root with epoch != leaf index + 1 accepted (no binding)",
+      "pass": true,
+      "detail": "q=1, e=11"
+    },
+    {
+      "test": "PQAnchor5 LMS-n32-H5-W4: honest root at leaf 2 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n32-H5-W4: rollback reuses leaf 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n32-H5-W4: second signature from reused leaf ACCEPTED under a fresh epoch (exposure)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n32-H5-W4: second signature from reused leaf rejected at its own epoch (already used)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n32-H5-W4: root with epoch = leaf index + 1 accepted",
+      "pass": true,
+      "detail": "q=3"
+    },
+    {
+      "test": "PQAnchor6 LMS-n32-H5-W4: root with epoch != leaf index + 1 rejected",
+      "pass": true,
+      "detail": "q=4, e=14"
+    },
+    {
+      "test": "PQAnchor6 LMS-n32-H5-W4: honest root at leaf 5 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n32-H5-W4: rollback reuses leaf 5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n32-H5-W4: second signature from reused leaf rejected under a fresh epoch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n32-H5-W4: second signature from reused leaf rejected at its own epoch (already used)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n24-H5-W4: root with epoch = leaf index + 1 accepted",
+      "pass": true,
+      "detail": "q=0"
+    },
+    {
+      "test": "PQAnchor5 LMS-n24-H5-W4: root with epoch != leaf index + 1 accepted (no binding)",
+      "pass": true,
+      "detail": "q=1, e=11"
+    },
+    {
+      "test": "PQAnchor5 LMS-n24-H5-W4: honest root at leaf 2 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n24-H5-W4: rollback reuses leaf 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n24-H5-W4: second signature from reused leaf ACCEPTED under a fresh epoch (exposure)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 LMS-n24-H5-W4: second signature from reused leaf rejected at its own epoch (already used)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n24-H5-W4: root with epoch = leaf index + 1 accepted",
+      "pass": true,
+      "detail": "q=3"
+    },
+    {
+      "test": "PQAnchor6 LMS-n24-H5-W4: root with epoch != leaf index + 1 rejected",
+      "pass": true,
+      "detail": "q=4, e=14"
+    },
+    {
+      "test": "PQAnchor6 LMS-n24-H5-W4: honest root at leaf 5 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n24-H5-W4: rollback reuses leaf 5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n24-H5-W4: second signature from reused leaf rejected under a fresh epoch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 LMS-n24-H5-W4: second signature from reused leaf rejected at its own epoch (already used)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 HSS-n24-H5-W4: root with epoch = leaf index + 1 accepted",
+      "pass": true,
+      "detail": "q=0"
+    },
+    {
+      "test": "PQAnchor5 HSS-n24-H5-W4: root with epoch != leaf index + 1 accepted (no binding)",
+      "pass": true,
+      "detail": "q=1, e=11"
+    },
+    {
+      "test": "PQAnchor5 HSS-n24-H5-W4: honest root at leaf 2 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 HSS-n24-H5-W4: rollback reuses leaf 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 HSS-n24-H5-W4: second signature from reused leaf ACCEPTED under a fresh epoch (exposure)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor5 HSS-n24-H5-W4: second signature from reused leaf rejected at its own epoch (already used)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 HSS-n24-H5-W4 (key on-chain): root with epoch = leaf index + 1 accepted",
+      "pass": true,
+      "detail": "q=3"
+    },
+    {
+      "test": "PQAnchor6 HSS-n24-H5-W4 (key on-chain): root with epoch != leaf index + 1 rejected",
+      "pass": true,
+      "detail": "q=4, e=14"
+    },
+    {
+      "test": "PQAnchor6 HSS-n24-H5-W4 (key on-chain): honest root at leaf 5 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 HSS-n24-H5-W4 (key on-chain): rollback reuses leaf 5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 HSS-n24-H5-W4 (key on-chain): second signature from reused leaf rejected under a fresh epoch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 HSS-n24-H5-W4 (key on-chain): second signature from reused leaf rejected at its own epoch (already used)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 HSS (H5)^2: 70 roots across two bottom-tree boundaries, epoch = q_top*32 + q_bot + 1, 7 of them out of order",
+      "pass": true,
+      "detail": "70/70 accepted"
+    },
+    {
+      "test": "PQAnchor6 HSS: off-by-one epoch rejected",
+      "pass": true,
+      "detail": "q=70"
+    },
+    {
+      "test": "PQAnchor6 per-record: sequence numbers 1..3 = leaf indices 0..2 + 1 accepted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "PQAnchor6 per-record: sequence number != leaf index + 1 rejected",
+      "pass": true,
+      "detail": "q=3, s=9"
+    }
+  ]
+}

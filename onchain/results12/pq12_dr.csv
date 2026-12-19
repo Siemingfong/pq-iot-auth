@@ -1,0 +1,66 @@
+variant,scheme,impl,devices,k,tx_gas,per_record,exec,zero_bytes,nonzero_bytes,fits_cap
+"DR-L (leaves posted, key in calldata)",ECDSA,ecrecover,10,10,352255,3523,245103,3578,4490,true
+"DR-L (leaves posted, key in calldata)",ECDSA,ecrecover,10,100,1385110,1385,556425,3687,33181,true
+"DR-L (leaves posted, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,10,3495525,34955,2994829,3636,29072,true
+"DR-L (leaves posted, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,100,4236024,4236,3276076,3765,57743,true
+"DR-L (leaves posted, key in calldata)",Falcon-1024,none (data cost only),10,10,1425550,14256,241974,3619,34209,true
+"DR-L (leaves posted, key in calldata)",Falcon-1024,none (data cost only),10,100,2574430,2574,560680,3723,62905,true
+"DR-L (leaves posted, key in calldata)",SLH-DSA-192s,none (data cost only),10,10,6689970,66900,302914,3925,165743,true
+"DR-L (leaves posted, key in calldata)",SLH-DSA-192s,none (data cost only),10,100,7838610,7839,632272,4037,194431,true
+"DR-L (leaves posted, key in calldata)",SLH-DSA-256s,none (data cost only),10,10,12108850,121089,454425,4629,301039,true
+"DR-L (leaves posted, key in calldata)",SLH-DSA-256s,none (data cost only),10,100,13257130,13257,798795,4753,329715,true
+"DR-0 (root only, key in calldata)",ECDSA,ecrecover,10,1,253624,25362,197696,3580,1288,true
+"DR-0 (root only, key in calldata)",ECDSA,ecrecover,10,10,253624,2536,197696,3580,1288,true
+"DR-0 (root only, key in calldata)",ECDSA,ecrecover,10,100,253624,254,197696,3580,1288,true
+"DR-0 (root only, key in calldata)",ECDSA,ecrecover,10,1000,253624,25,197696,3580,1288,true
+"DR-0 (root only, key in calldata)",ECDSA,ecrecover,10,10000,253624,3,197696,3580,1288,true
+"DR-0 (root only, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,1,3367623,336762,2918619,3677,25831,true
+"DR-0 (root only, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,10,3367623,33676,2918619,3677,25831,true
+"DR-0 (root only, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,100,3367623,3368,2918619,3677,25831,true
+"DR-0 (root only, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,1000,3367623,337,2918619,3677,25831,true
+"DR-0 (root only, key in calldata)",LMS-H10-W4,Solidity LMS (real),10,10000,3367623,34,2918619,3677,25831,true
+"DR-0 (root only, key in calldata)",Falcon-1024,none (data cost only),10,1,1297520,129752,193666,3620,31008,true
+"DR-0 (root only, key in calldata)",Falcon-1024,none (data cost only),10,10,1297520,12975,193666,3620,31008,true
+"DR-0 (root only, key in calldata)",Falcon-1024,none (data cost only),10,100,1297520,1298,193666,3620,31008,true
+"DR-0 (root only, key in calldata)",Falcon-1024,none (data cost only),10,1000,1297520,130,193666,3620,31008,true
+"DR-0 (root only, key in calldata)",Falcon-1024,none (data cost only),10,10000,1297520,13,193666,3620,31008,true
+"DR-0 (root only, key in calldata)",SLH-DSA-192s,none (data cost only),10,1,6562030,656203,253303,3923,162545,true
+"DR-0 (root only, key in calldata)",SLH-DSA-192s,none (data cost only),10,10,6562030,65620,253303,3923,162545,true
+"DR-0 (root only, key in calldata)",SLH-DSA-192s,none (data cost only),10,100,6562030,6562,253303,3923,162545,true
+"DR-0 (root only, key in calldata)",SLH-DSA-192s,none (data cost only),10,1000,6562030,656,253303,3923,162545,true
+"DR-0 (root only, key in calldata)",SLH-DSA-192s,none (data cost only),10,10000,6562030,66,253303,3923,162545,true
+"DR-0 (root only, key in calldata)",SLH-DSA-256s,none (data cost only),10,1,11981660,1198166,402980,4602,297866,true
+"DR-0 (root only, key in calldata)",SLH-DSA-256s,none (data cost only),10,10,11981660,119817,402980,4602,297866,true
+"DR-0 (root only, key in calldata)",SLH-DSA-256s,none (data cost only),10,100,11981660,11982,402980,4602,297866,true
+"DR-0 (root only, key in calldata)",SLH-DSA-256s,none (data cost only),10,1000,11981660,1198,402980,4602,297866,true
+"DR-0 (root only, key in calldata)",SLH-DSA-256s,none (data cost only),10,10000,11981660,120,402980,4602,297866,true
+"DR-0C (root only, key on-chain)",ECDSA,ecrecover,10,1,292434,29243,240414,3479,1069,true
+"DR-0C (root only, key on-chain)",ECDSA,ecrecover,10,10,292434,2924,240414,3479,1069,true
+"DR-0C (root only, key on-chain)",ECDSA,ecrecover,10,100,292434,292,240414,3479,1069,true
+"DR-0C (root only, key on-chain)",ECDSA,ecrecover,10,1000,292434,29,240414,3479,1069,true
+"DR-0C (root only, key on-chain)",ECDSA,ecrecover,10,10000,292434,3,240414,3479,1069,true
+"DR-0C (root only, key on-chain)",LMS-H10-W4,Solidity LMS (real),10,1,3339870,333987,2899714,3561,25307,true
+"DR-0C (root only, key on-chain)",LMS-H10-W4,Solidity LMS (real),10,10,3339870,33399,2899714,3561,25307,true
+"DR-0C (root only, key on-chain)",LMS-H10-W4,Solidity LMS (real),10,100,3339870,3340,2899714,3561,25307,true
+"DR-0C (root only, key on-chain)",LMS-H10-W4,Solidity LMS (real),10,1000,3339870,334,2899714,3561,25307,true
+"DR-0C (root only, key on-chain)",LMS-H10-W4,Solidity LMS (real),10,10000,3339870,33,2899714,3561,25307,true
+"DR-0C (root only, key on-chain)",Falcon-1024,none (data cost only),10,1,579130,57913,226885,3289,13131,true
+"DR-0C (root only, key on-chain)",Falcon-1024,none (data cost only),10,10,579130,5791,226885,3289,13131,true
+"DR-0C (root only, key on-chain)",Falcon-1024,none (data cost only),10,100,579130,579,226885,3289,13131,true
+"DR-0C (root only, key on-chain)",Falcon-1024,none (data cost only),10,1000,579130,58,226885,3289,13131,true
+"DR-0C (root only, key on-chain)",Falcon-1024,none (data cost only),10,10000,579130,6,226885,3289,13131,true
+"DR-0C (root only, key on-chain)",SLH-DSA-192s,none (data cost only),10,1,6540540,654054,295324,3786,162042,true
+"DR-0C (root only, key on-chain)",SLH-DSA-192s,none (data cost only),10,10,6540540,65405,295324,3786,162042,true
+"DR-0C (root only, key on-chain)",SLH-DSA-192s,none (data cost only),10,100,6540540,6541,295324,3786,162042,true
+"DR-0C (root only, key on-chain)",SLH-DSA-192s,none (data cost only),10,1000,6540540,654,295324,3786,162042,true
+"DR-0C (root only, key on-chain)",SLH-DSA-192s,none (data cost only),10,10000,6540540,65,295324,3786,162042,true
+"DR-0C (root only, key on-chain)",SLH-DSA-256s,none (data cost only),10,1,11951780,1195178,444038,4318,297190,true
+"DR-0C (root only, key on-chain)",SLH-DSA-256s,none (data cost only),10,10,11951780,119518,444038,4318,297190,true
+"DR-0C (root only, key on-chain)",SLH-DSA-256s,none (data cost only),10,100,11951780,11952,444038,4318,297190,true
+"DR-0C (root only, key on-chain)",SLH-DSA-256s,none (data cost only),10,1000,11951780,1195,444038,4318,297190,true
+"DR-0C (root only, key on-chain)",SLH-DSA-256s,none (data cost only),10,10000,11951780,120,444038,4318,297190,true
+"DR-L (leaves posted, key in calldata)",ECDSA,ecrecover,4,1000,5160580,1290,1488263,1998,127990,true
+"DR-L (leaves posted, key in calldata)",LMS-H10-W4,Solidity LMS (real),4,1000,5555180,1389,2624662,1986,137858,true
+"DR-L (leaves posted, key in calldata)",Falcon-1024,none (data cost only),4,1000,5638960,1410,1497407,1924,139968,true
+"DR-L (leaves posted, key in calldata)",SLH-DSA-192s,none (data cost only),4,1000,7743330,1936,1529495,2093,192535,true
+"DR-L (leaves posted, key in calldata)",SLH-DSA-256s,none (data cost only),4,1000,9910900,2478,1586357,2374,246654,true

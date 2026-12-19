@@ -1,0 +1,89 @@
+design,candidate,k,per_record
+DR-L,LMS n=32 H20 (today),1,344942
+DR-L,LMS n=32 H20 (today),2,172902
+DR-L,LMS n=32 H20 (today),5,69677
+DR-L,LMS n=32 H20 (today),10,35271
+DR-L,LMS n=32 H20 (today),20,18067
+DR-L,LMS n=32 H20 (today),50,7745
+DR-L,LMS n=32 H20 (today),100,4304
+DR-L,LMS n=32 H20 (today),200,2584
+DR-L,LMS n=32 H20 (today),500,1552
+DR-L,LMS n=32 H20 (today),1000,1398
+DR-L,LMS n=32 H20 (today),2000,1338
+DR-L,HSS n=32 (H10)^2 (today),1,673826
+DR-L,HSS n=32 (H10)^2 (today),2,337344
+DR-L,HSS n=32 (H10)^2 (today),5,135454
+DR-L,HSS n=32 (H10)^2 (today),10,68158
+DR-L,HSS n=32 (H10)^2 (today),20,34509
+DR-L,HSS n=32 (H10)^2 (today),50,14322
+DR-L,HSS n=32 (H10)^2 (today),100,7592
+DR-L,HSS n=32 (H10)^2 (today),200,4228
+DR-L,HSS n=32 (H10)^2 (today),500,2209
+DR-L,HSS n=32 (H10)^2 (today),1000,1537
+DR-L,HSS n=32 (H10)^2 (today),2000,1383
+DR-L,ML-DSA-87 (draft precompile),1,294402
+DR-L,ML-DSA-87 (draft precompile),2,147839
+DR-L,ML-DSA-87 (draft precompile),5,59902
+DR-L,ML-DSA-87 (draft precompile),10,30590
+DR-L,ML-DSA-87 (draft precompile),20,15934
+DR-L,ML-DSA-87 (draft precompile),50,7141
+DR-L,ML-DSA-87 (draft precompile),100,4209
+DR-L,ML-DSA-87 (draft precompile),200,2744
+DR-L,ML-DSA-87 (draft precompile),500,1865
+DR-L,ML-DSA-87 (draft precompile),1000,1571
+DR-L,ML-DSA-87 (draft precompile),2000,1425
+DR-L,ECDSA (not PQ),1,23988
+DR-L,ECDSA (not PQ),2,12425
+DR-L,ECDSA (not PQ),5,5487
+DR-L,ECDSA (not PQ),10,3174
+DR-L,ECDSA (not PQ),20,2017
+DR-L,ECDSA (not PQ),50,1455
+DR-L,ECDSA (not PQ),100,1366
+DR-L,ECDSA (not PQ),200,1322
+DR-L,ECDSA (not PQ),500,1296
+DR-L,ECDSA (not PQ),1000,1287
+DR-L,ECDSA (not PQ),2000,1283
+DR-0C,LMS n=32 H20 (today),1,348398
+DR-0C,LMS n=32 H20 (today),2,174199
+DR-0C,LMS n=32 H20 (today),5,69680
+DR-0C,LMS n=32 H20 (today),10,34840
+DR-0C,LMS n=32 H20 (today),20,17420
+DR-0C,LMS n=32 H20 (today),50,6968
+DR-0C,LMS n=32 H20 (today),100,3484
+DR-0C,LMS n=32 H20 (today),200,1742
+DR-0C,LMS n=32 H20 (today),500,697
+DR-0C,LMS n=32 H20 (today),1000,348
+DR-0C,LMS n=32 H20 (today),2000,174
+DR-0C,HSS n=32 (H10)^2 (today),1,673650
+DR-0C,HSS n=32 (H10)^2 (today),2,336825
+DR-0C,HSS n=32 (H10)^2 (today),5,134730
+DR-0C,HSS n=32 (H10)^2 (today),10,67365
+DR-0C,HSS n=32 (H10)^2 (today),20,33683
+DR-0C,HSS n=32 (H10)^2 (today),50,13473
+DR-0C,HSS n=32 (H10)^2 (today),100,6737
+DR-0C,HSS n=32 (H10)^2 (today),200,3368
+DR-0C,HSS n=32 (H10)^2 (today),500,1347
+DR-0C,HSS n=32 (H10)^2 (today),1000,674
+DR-0C,HSS n=32 (H10)^2 (today),2000,337
+DR-0C,ML-DSA-87 (draft precompile),1,189072
+DR-0C,ML-DSA-87 (draft precompile),2,94536
+DR-0C,ML-DSA-87 (draft precompile),5,37814
+DR-0C,ML-DSA-87 (draft precompile),10,18907
+DR-0C,ML-DSA-87 (draft precompile),20,9454
+DR-0C,ML-DSA-87 (draft precompile),50,3781
+DR-0C,ML-DSA-87 (draft precompile),100,1891
+DR-0C,ML-DSA-87 (draft precompile),200,945
+DR-0C,ML-DSA-87 (draft precompile),500,378
+DR-0C,ML-DSA-87 (draft precompile),1000,189
+DR-0C,ML-DSA-87 (draft precompile),2000,95
+DR-0C,ECDSA (not PQ),1,25688
+DR-0C,ECDSA (not PQ),2,12844
+DR-0C,ECDSA (not PQ),5,5138
+DR-0C,ECDSA (not PQ),10,2569
+DR-0C,ECDSA (not PQ),20,1284
+DR-0C,ECDSA (not PQ),50,514
+DR-0C,ECDSA (not PQ),100,257
+DR-0C,ECDSA (not PQ),200,128
+DR-0C,ECDSA (not PQ),500,51
+DR-0C,ECDSA (not PQ),1000,26
+DR-0C,ECDSA (not PQ),2000,13

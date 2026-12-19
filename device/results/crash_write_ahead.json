@@ -1,0 +1,18 @@
+{
+ "strategy": "write-ahead",
+ "every": 16,
+ "first_counter": 0,
+ "boots": 151,
+ "power_cuts": 150,
+ "signatures_released": 2971,
+ "leaves_consumed": 4279,
+ "distinct_leaves_signed": 2971,
+ "leaves_skipped": 1308,
+ "leaves_reused": 0,
+ "signatures_on_reused_leaves": 0,
+ "boots_with_reuse": 0,
+ "counter_writes": 268,
+ "boot_writes": 151,
+ "writes_per_signature": 0.141,
+ "reuse_events": []
+}

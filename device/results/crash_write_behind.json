@@ -1,0 +1,159 @@
+{
+ "strategy": "write-behind",
+ "every": 16,
+ "first_counter": 18768,
+ "boots": 94,
+ "power_cuts": 93,
+ "signatures_released": 1662,
+ "leaves_consumed": 1074,
+ "distinct_leaves_signed": 1074,
+ "leaves_skipped": 0,
+ "leaves_reused": 399,
+ "signatures_on_reused_leaves": 987,
+ "boots_with_reuse": 84,
+ "counter_writes": 67,
+ "boot_writes": 94,
+ "writes_per_signature": 0.0969,
+ "reuse_events": [
+  {
+   "boot": 5,
+   "loaded": 18816,
+   "reused_leaves": 9,
+   "first": 18816,
+   "last": 18824
+  },
+  {
+   "boot": 6,
+   "loaded": 18832,
+   "reused_leaves": 6,
+   "first": 18832,
+   "last": 18837
+  },
+  {
+   "boot": 8,
+   "loaded": 18864,
+   "reused_leaves": 12,
+   "first": 18864,
+   "last": 18875
+  },
+  {
+   "boot": 9,
+   "loaded": 18880,
+   "reused_leaves": 4,
+   "first": 18880,
+   "last": 18883
+  },
+  {
+   "boot": 10,
+   "loaded": 18896,
+   "reused_leaves": 7,
+   "first": 18896,
+   "last": 18902
+  },
+  {
+   "boot": 11,
+   "loaded": 18912,
+   "reused_leaves": 5,
+   "first": 18912,
+   "last": 18916
+  },
+  {
+   "boot": 12,
+   "loaded": 18912,
+   "reused_leaves": 7,
+   "first": 18912,
+   "last": 18918
+  },
+  {
+   "boot": 13,
+   "loaded": 18912,
+   "reused_leaves": 7,
+   "first": 18912,
+   "last": 18918
+  },
+  {
+   "boot": 14,
+   "loaded": 18912,
+   "reused_leaves": 9,
+   "first": 18912,
+   "last": 18920
+  },
+  {
+   "boot": 15,
+   "loaded": 18928,
+   "reused_leaves": 2,
+   "first": 18928,
+   "last": 18929
+  },
+  {
+   "boot": 16,
+   "loaded": 18928,
+   "reused_leaves": 15,
+   "first": 18928,
+   "last": 18942
+  },
+  {
+   "boot": 17,
+   "loaded": 18928,
+   "reused_leaves": 15,
+   "first": 18928,
+   "last": 18942
+  },
+  {
+   "boot": 18,
+   "loaded": 18944,
+   "reused_leaves": 6,
+   "first": 18944,
+   "last": 18949
+  },
+  {
+   "boot": 19,
+   "loaded": 18960,
+   "reused_leaves": 4,
+   "first": 18960,
+   "last": 18963
+  },
+  {
+   "boot": 20,
+   "loaded": 18976,
+   "reused_leaves": 2,
+   "first": 18976,
+   "last": 18977
+  },
+  {
+   "boot": 21,
+   "loaded": 18976,
+   "reused_leaves": 7,
+   "first": 18976,
+   "last": 18982
+  },
+  {
+   "boot": 23,
+   "loaded": 18992,
+   "reused_leaves": 4,
+   "first": 18992,
+   "last": 18995
+  },
+  {
+   "boot": 24,
+   "loaded": 18992,
+   "reused_leaves": 6,
+   "first": 18992,
+   "last": 18997
+  },
+  {
+   "boot": 25,
+   "loaded": 19008,
+   "reused_leaves": 6,
+   "first": 19008,
+   "last": 19013
+  },
+  {
+   "boot": 26,
+   "loaded": 19008,
+   "reused_leaves": 15,
+   "first": 19008,
+   "last": 19022
+  }
+ ]
+}

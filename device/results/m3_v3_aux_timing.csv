@@ -1,0 +1,6 @@
+config,sig_bytes,pub_bytes,keygen_s,load_s,sign_median_ms,sign_max_ms,sign_first_ms,verify_median_ms,sign_median_Mcycles,n_sign,verify_ok,heap_peak_bytes,stack_used_bytes,leaves_ok
+LMS-H10-W4-aux0,2512,60,128.208,128.209,316.24,322.05,310.32,63.37,22.769,4,4,7540,16384,True
+LMS-H10-W4-aux4k,2512,60,128.214,2.012,316.24,320.82,317.02,62.53,22.769,4,4,10264,16384,True
+LMS-H10-W4-aux12k,2512,60,128.23,2.024,315.79,320.38,320.38,60.85,22.737,4,4,18456,16384,True
+HSS-H10/H10-W4-aux4k,5076,60,128.214,130.906,690.72,692.39,692.39,132.59,49.732,4,4,18360,16384,True
+HSS-H10/H10-W4-aux12k,5076,60,128.23,128.919,692.39,694.06,694.06,125.89,49.852,4,4,26552,16384,True

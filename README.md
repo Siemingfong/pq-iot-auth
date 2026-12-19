@@ -21,7 +21,29 @@ Gas per record (revised version; device-signed roots compared with ECDSA in the 
 
 Post-quantum device authentication is deployable today (LMS verified in Solidity) at a premium that device-side batching keeps to a few thousand gas per record.
 
+### v2.11 revision
+
+- **Equal security category.** Grouped by NIST category, LMS verified in Solidity today costs the same as ML-DSA-87 with its draft precompile at category 5 (4,212 vs 4,223 gas per record, k = 100, leaves posted), and less from about 100 records per root: under the EIP-7623 floor, signature verification is absorbed once a root covers about 550 records (closed form in `onchain/costmodel.py`).
+- **Security fixes (`PQAnchor6.sol`).** Post-quantum-only registration after setup (PQAnchor5's ECDSA-authorized registration could rebind an honest device's key) and epoch bound to the LMS/HSS leaf index, so a signature from a reused leaf can be anchored at most once. 57 tests against PQAnchor5 and PQAnchor6; at most 0.5 % extra gas.
+- **Cost model and design selection.** Model fitted on 17 configurations and validated on 124 held-out transactions (max error 3.6 %); `planner.py` maps a deployment's requirements to scheme, parameters, design and batch size.
+- **Device side (FIT IoT-LAB, Cortex-M3).** LMS-H10-W4 signs in 316 ms and 51 mJ; 4 KB of aux data cuts the reload after a reboot from 128 s to 2 s. Under random power cuts, a write-ahead counter in flash never reused a leaf (150 cuts), while write-behind reused leaves after 90 % of the restarts (93 cuts). See `device/`.
+
 ## Repository layout
+
+```
+onchain/ (v2.11, revision after the JISA review)
+  PQAnchor6.sol                 PQAnchor5 + post-quantum-only registration after seal() and epoch = leaf index + 1
+  test_pqanchor6.mjs            57 security checks against PQAnchor5 and PQAnchor6 (results13/)
+  lms_signer6.py                LMS/HSS signer with backup/restore (rollback simulation)
+  pq_gasbench12.mjs             Falcon-1024, SLH-DSA-192s/256s rows for the equal-category table (results12/)
+  pq_gasbench13.mjs             exact gas of the leaf-index check, PQAnchor5 vs PQAnchor6 (results13/)
+  pq_gasbench14.mjs, lms_signer14.py   cost-model calibration, 17 configurations (results14/)
+  costmodel.py, planner.py, planner_figs.py   cost model, floor absorption threshold, design selection
+device/
+  lms_bench/                    RIOT firmware (Cisco hash-sigs) for FIT IoT-LAB M3 nodes: bench and power-cut modes,
+                                flash counter log with a host power-cut test, run and analysis scripts
+  results/                      timing, energy, aux, power-cut summaries; raw/ serial logs and consumption traces
+```
 
 ```
 onchain/ (revision)

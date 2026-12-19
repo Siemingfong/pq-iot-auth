@@ -1,0 +1,247 @@
+{
+  "environment": {
+    "evm": "@ethereumjs/vm 10.1.3",
+    "hardfork": "osaka",
+    "solc": "0.8.28+commit.7893614a.Emscripten.clang",
+    "chain_id": 1,
+    "verify_gas": {
+      "ML-DSA-44": {
+        "Precompile EIP-8355": 6606,
+        "Solidity, NIST (optimized)": 1192929,
+        "Solidity, EVM-friendly (optimized)": 845438
+      },
+      "ML-DSA-44 (EIP-8051 key)": {
+        "Precompile EIP-8051": 4600
+      },
+      "ML-DSA-65": {
+        "Precompile EIP-8355": 9106
+      },
+      "Falcon-512": {
+        "Precompile EIP-8052": 3200,
+        "Solidity, EVM-friendly": 1547336
+      },
+      "SLH-DSA-128s": {
+        "none (data cost only)": 100
+      },
+      "P-256": {
+        "Precompile EIP-7951": 7000
+      },
+      "Hybrid ML-DSA-44 + ECDSA": {
+        "EIP-8355 + ecrecover": 9706
+      },
+      "Hybrid Falcon-512 + ECDSA": {
+        "EIP-8052 + ecrecover": 6300
+      },
+      "ML-DSA-87": {
+        "Precompile EIP-8355": 13606
+      },
+      "Falcon-1024": {
+        "none (data cost only)": 100
+      },
+      "SLH-DSA-192s": {
+        "none (data cost only)": 100
+      },
+      "SLH-DSA-256s": {
+        "none (data cost only)": 100
+      }
+    }
+  },
+  "pricing_check": {
+    "diff_max": 0,
+    "runs": 0
+  },
+  "rows": [
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "fit",
+      "m": 1,
+      "k": 10,
+      "tx_gas": 712734,
+      "exec": 602814,
+      "tokens": 22230,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "fit",
+      "m": 5,
+      "k": 10,
+      "tx_gas": 3402718,
+      "exec": 2938230,
+      "tokens": 110872,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "fit",
+      "m": 1,
+      "k": 100,
+      "tx_gas": 823156,
+      "exec": 667180,
+      "tokens": 33744,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "fit",
+      "m": 5,
+      "k": 100,
+      "tx_gas": 3817722,
+      "exec": 3123386,
+      "tokens": 168334,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "check",
+      "m": 10,
+      "k": 10,
+      "tx_gas": 6809497,
+      "exec": 5901925,
+      "tokens": 221643,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "check",
+      "m": 10,
+      "k": 100,
+      "tx_gas": 7619619,
+      "exec": 6252639,
+      "tokens": 336495,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "check",
+      "m": 2,
+      "k": 500,
+      "tx_gas": 2268327,
+      "exec": 1569211,
+      "tokens": 169529,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-L",
+      "role": "check",
+      "m": 4,
+      "k": 1000,
+      "tx_gas": 6158885,
+      "exec": 3761069,
+      "tokens": 594204,
+      "reg_gas": 45702
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0",
+      "role": "fit",
+      "m": 1,
+      "k": 1,
+      "tx_gas": 712547,
+      "exec": 607615,
+      "tokens": 20983,
+      "reg_gas": 45714
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0",
+      "role": "fit",
+      "m": 5,
+      "k": 1,
+      "tx_gas": 3367425,
+      "exec": 2928681,
+      "tokens": 104436,
+      "reg_gas": 45714
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0",
+      "role": "check",
+      "m": 10,
+      "k": 1,
+      "tx_gas": 6667495,
+      "exec": 5810871,
+      "tokens": 208906,
+      "reg_gas": 45714
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0",
+      "role": "check",
+      "m": 20,
+      "k": 1,
+      "tx_gas": 13367483,
+      "exec": 11675555,
+      "tokens": 417732,
+      "reg_gas": 45714
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0C",
+      "role": "fit",
+      "m": 1,
+      "k": 1,
+      "tx_gas": 715805,
+      "exec": 611837,
+      "tokens": 20742,
+      "reg_gas": 112560
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0C",
+      "role": "fit",
+      "m": 5,
+      "k": 1,
+      "tx_gas": 3384260,
+      "exec": 2949856,
+      "tokens": 103351,
+      "reg_gas": 112560
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0C",
+      "role": "check",
+      "m": 10,
+      "k": 1,
+      "tx_gas": 6710463,
+      "exec": 5862915,
+      "tokens": 206637,
+      "reg_gas": 112560
+    },
+    {
+      "scheme": "LMS-HSS-H10W4x2",
+      "impl": "Solidity LMS (real)",
+      "design": "DR-0C",
+      "role": "check",
+      "m": 20,
+      "k": 1,
+      "tx_gas": 13414438,
+      "exec": 11740902,
+      "tokens": 413134,
+      "reg_gas": 112560
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+#define FLASHPAGE_SIZE 2048u
+#define FLASHPAGE_NUMOF 16u

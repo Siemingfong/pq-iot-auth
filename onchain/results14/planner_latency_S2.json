@@ -1,0 +1,30 @@
+[
+ {
+  "latency_s": 600,
+  "k": 1,
+  "choice": "LMS-n32-H20-W4",
+  "design": "DR-L",
+  "per_record": 344942.3
+ },
+ {
+  "latency_s": 3600,
+  "k": 2,
+  "choice": "LMS-n32-H20-W4",
+  "design": "DR-L",
+  "per_record": 172901.8
+ },
+ {
+  "latency_s": 21600,
+  "k": 12,
+  "choice": "LMS-n32-H15-W4",
+  "design": "DR-L",
+  "per_record": 29252.1
+ },
+ {
+  "latency_s": 86400,
+  "k": 50,
+  "choice": "LMS-n32-H15-W4",
+  "design": "DR-L",
+  "per_record": 7676.8
+ }
+]
