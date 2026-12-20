@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite the article below."
-title: "pq-iot-auth: cost of post-quantum authentication of IoT data on Ethereum"
+title: "pq-iot-auth: end-to-end post-quantum authentication of IoT data on Ethereum"
 authors:
   - family-names: Sie
     given-names: Ming-Fong
@@ -8,11 +8,12 @@ authors:
     affiliation: "Chung Yuan Christian University"
 license: MIT
 doi: "10.5281/zenodo.24046738"
-version: "v2.10"
+version: "v2.11"
+date-released: "2026-12-20"
 repository-code: "https://github.com/Siemingfong/pq-iot-auth"
 preferred-citation:
   type: article
-  title: "Post-Quantum Authentication of IoT Data on Ethereum: Signatures, the Calldata Floor, and the Case for Device-Signed Merkle Roots"
+  title: "End-to-End Post-Quantum Authentication of IoT Data on Ethereum with Stateful Hash-Based Signatures"
   authors:
     - family-names: Sie
       given-names: Ming-Fong
@@ -20,4 +21,4 @@ preferred-citation:
   year: 2026
   doi: "10.48550/arXiv.2611.08108"
   url: "https://arxiv.org/abs/2611.08108"
-  notes: "arXiv preprint arXiv:2611.08108"
+  notes: "Revised manuscript; an earlier version is the arXiv preprint arXiv:2611.08108"

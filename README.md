@@ -4,7 +4,7 @@
 
 Archived releases: v2.10 [10.5281/zenodo.24046738](https://doi.org/10.5281/zenodo.24046738) (journal submission); v2.9 [10.5281/zenodo.24046464](https://doi.org/10.5281/zenodo.24046464); v2.8 [10.5281/zenodo.24025066](https://doi.org/10.5281/zenodo.24025066) (first complete release); v2.7 [10.5281/zenodo.24007067](https://doi.org/10.5281/zenodo.24007067); v2.6 [10.5281/zenodo.23998670](https://doi.org/10.5281/zenodo.23998670); v2.5 [10.5281/zenodo.23996908](https://doi.org/10.5281/zenodo.23996908); v2.4 [10.5281/zenodo.23995262](https://doi.org/10.5281/zenodo.23995262); v2.3 [10.5281/zenodo.23970176](https://doi.org/10.5281/zenodo.23970176) (arXiv v1); v2.2 [10.5281/zenodo.23969084](https://doi.org/10.5281/zenodo.23969084).
 
-Code and data for the article ([arXiv:2611.08108](https://arxiv.org/abs/2611.08108)) **"Post-Quantum Authentication of IoT Data on Ethereum: Signatures, the Calldata Floor, and the Case for Device-Signed Merkle Roots"** (M.-F. Sie, 2026, manuscript submitted).
+Code and data for the article **"End-to-End Post-Quantum Authentication of IoT Data on Ethereum with Stateful Hash-Based Signatures"** (M.-F. Sie, 2026, manuscript in preparation; an earlier version is [arXiv:2611.08108](https://arxiv.org/abs/2611.08108), "Post-Quantum Authentication of IoT Data on Ethereum: Signatures, the Calldata Floor, and the Case for Device-Signed Merkle Roots").
 
 The study measures what post-quantum (PQ) authentication of IoT records costs on Ethereum under the current execution rules (Osaka: EIP-7623 calldata floor, EIP-7825 per-transaction gas cap), for ML-DSA, Falcon and SLH-DSA, with today's Solidity verifiers and with proposed precompiles (EIP-8355, EIP-8052).
 
